@@ -13,7 +13,7 @@ Instead, always use a standard **Google AI Studio API key** from [aistudio.googl
 
 ## Quick Start
 ```bash
-git clone [https://github.com/brianshef/free-local-ai-stack.git](https://github.com/brianshef/free-local-ai-stack.git)
+git clone https://github.com/brianshef/free-local-ai-stack.git
 cd free-local-ai-stack
 powershell -ExecutionPolicy Bypass -File .\setup.ps1
 ```
