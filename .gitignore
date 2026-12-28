@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# OpenCode live config (keep opencode.template.json tracked)
+opencode.json
+.opencode/
+
+# OmniRoute runtime data, databases, and logs
+omniroute-data/
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+call_logs/
+*.log
+
+# VS Code & OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary backups
+*.bak
+*.tmp
